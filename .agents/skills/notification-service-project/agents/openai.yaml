@@ -1,0 +1,3 @@
+interface:
+  display_name: "notification-service"
+  short_description: "Разработка и тестирование notification-service"
